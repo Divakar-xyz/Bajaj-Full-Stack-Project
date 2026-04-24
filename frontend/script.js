@@ -1,4 +1,4 @@
-const apiBase = window.API_BASE_URL;
+const apiBase = "https://bajaj-full-stack-project-nvbj.onrender.com";
 
 const submitBtn = document.getElementById("submitBtn");
 const edgeInput = document.getElementById("edgeInput");
