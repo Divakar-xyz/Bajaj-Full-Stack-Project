@@ -1,0 +1,39 @@
+body {
+  margin: 20px;
+  font-family: Arial, sans-serif;
+  line-height: 1.4;
+}
+
+.container {
+  max-width: 700px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+button {
+  padding: 8px 14px;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+pre {
+  background: #f4f4f4;
+  padding: 10px;
+  border: 1px solid #ccc;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+#messageBox {
+  color: #b00020;
+}

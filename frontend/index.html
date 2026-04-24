@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BFHL Hierarchy Builder</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>BFHL Hierarchy Builder</h1>
+      <p>Enter data like <code>["A->B", "A->C", "B->D"]</code></p>
+
+      <label for="edgeInput">Input</label>
+      <textarea id="edgeInput" rows="8"></textarea>
+
+      <button id="submitBtn">Submit</button>
+
+      <p id="messageBox"></p>
+
+      <h2>Summary</h2>
+      <pre id="summaryBox">No data yet.</pre>
+
+      <h2>Invalid Entries</h2>
+      <pre id="invalidBox">No data yet.</pre>
+
+      <h2>Duplicate Edges</h2>
+      <pre id="duplicateBox">No data yet.</pre>
+
+      <h2>Hierarchies</h2>
+      <pre id="treeBox">No data yet.</pre>
+    </div>
+
+    <script src="./config.js"></script>
+    <script src="./script.js"></script>
+  </body>
+  </html>
