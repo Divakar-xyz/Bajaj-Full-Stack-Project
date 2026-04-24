@@ -1,4 +1,4 @@
-const apiBase = window.API_BASE_URL || "http://localhost:5000";
+const apiBase = window.API_BASE_URL;
 
 const submitBtn = document.getElementById("submitBtn");
 const edgeInput = document.getElementById("edgeInput");
